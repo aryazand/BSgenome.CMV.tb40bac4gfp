@@ -1,0 +1,10 @@
+import(Seqinfo)
+import(BSgenome)
+
+### Don't export BSgenome.CMV.tb40bac4gfp or cmv_tb40_bac4_gfp (the new and
+### old names of the BSgenome object defined in this package): the object
+### is created and its 2 names are dynamically exported at load time (refer
+### to R/zzz.R for the details).
+#export(BSgenome.CMV.tb40bac4gfp)
+#export(cmv_tb40_bac4_gfp)
+
